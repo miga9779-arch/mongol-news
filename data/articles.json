@@ -1,5 +1,53 @@
 [
  {
+  "id": "4c57ae358346",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+  "orig_title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+  "published": "2026-12-06T23:28:36+00:00",
+  "title": "Трамп Холбооны нөөцийн хурлын өмнө хүүг эрс бууруулахыг шаардлаа",
+  "summary": "АНУ-ын Ерөнхийлөгч Дональд Трамп Холбооны нөөцийн сангийн хурлын өмнө бодлогын хүүг «асар их» хэмжээгээр бууруулахыг уриаллаа. Түүний үзэж буйгаар зээлийн өртөг буурах нь бизнес эрхлэгчид болон хэрэглэгчдэд ашигтай. Гэвч инфляцын талаарх болгоомжлол хэвээр байгаа юм.",
+  "category": "Эдийн засаг",
+  "created": "2026-12-06T23:36:07.779039+00:00"
+ },
+ {
+  "id": "e5cfc1cd24fc",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+  "orig_title": "Watch: What hurdles remain before a new Israeli government forms?",
+  "published": "2026-12-06T22:51:59+00:00",
+  "title": "Израилд шинэ засгийн газар байгуулахад ямар саад бэрхшээл үлдсэн бэ?",
+  "summary": "Израилийн улс төрч Гади Айзенкот засгийн газар байгуулахад бэлэн байгаагаа тус улсын Ерөнхийлөгч Исаак Херцогт мэдэгджээ. Шинэ засгийн газар байгуулагдахаас өмнө хэд хэдэн саад бэрхшээл шийдэгдэх шаардлагатай хэвээр байна. Мэдээний сурвалжлагч эдгээр бэрхшээлийн талаар тайлбарлажээ.",
+  "category": "Улс төр",
+  "created": "2026-12-06T23:36:12.731674+00:00"
+ },
+ {
+  "id": "bdfabd90c5c3",
+  "source_id": "npr",
+  "source_name": "NPR",
+  "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+  "orig_title": "Israel's Gadi Eisenkot announces formation of government",
+  "published": "2026-12-06T22:49:07+00:00",
+  "title": "Гади Айзенкот засгийн газраа бүрдүүлснээ зарлалаа",
+  "summary": "Израилийн улс төрч Гади Айзенкот эвслийн засгийн газар бүрдүүлснээ Ерөнхийлөгч Херцогт мэдэгджээ. Тэрбээр парламент буюу Кнессетээс батламж авахад бэлэн байгаагаа илэрхийлсэн байна. Энэ нь түүнийг Израилийн 15 дахь Ерөнхий сайд болох замыг нээж байна.",
+  "category": "Улс төр",
+  "created": "2026-12-06T23:36:16.859134+00:00"
+ },
+ {
+  "id": "3a631a4b062a",
+  "source_id": "npr",
+  "source_name": "NPR",
+  "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+  "orig_title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+  "published": "2026-12-06T22:49:03+00:00",
+  "title": "Асадын дэглэм унаснаас хойш хоёр жилийн дараа Сирийн цөөнхүүд ирээдүйдээ санаа зовж байна",
+  "summary": "Сирид Башар Асадын дэглэм унаснаас хойш хоёр жил өнгөрчээ. Газар дундын тэнгисийн эргийн бүс нутагт амьдардаг цөөнх бүлгүүд хүчирхийллийн улмаас амиа алдсан ойр дотны хүмүүсээ гашуудсаар байна. Тэд шинэ Сирид өөрсдөдөө байр суурь олдох эсэхэд эргэлзэж, ирээдүйдээ санаа зовниж байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-06T23:36:22.983419+00:00"
+ },
+ {
   "id": "69de655763bd",
   "source_id": "aljazeera",
   "source_name": "Al Jazeera",
