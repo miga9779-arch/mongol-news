@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site_title }}{% endblock %}</title>
+<meta name="description" content="Дэлхийн албан ёсны мэдээллийн эх сурвалжуудын мэдээг монгол хэлээр товчлон хүргэнэ.">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="{{ site_title }}" href="feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">{{ site_title }}</a>
+    <span class="tag">Дэлхийн мэдээ, монголоор, товчоор</span>
+  </div>
+  <nav class="wrap cats">
+    <a href="index.html" class="{{ 'on' if not active }}">Бүгд</a>
+    {% for c in categories %}<a href="{{ cat_links[c] }}" class="{{ 'on' if active == c }}">{{ c }}</a>{% endfor %}
+    <a href="about.html" class="{{ 'on' if active == 'about' }}">Бидний тухай</a>
+  </nav>
+</header>
+<main class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer class="wrap foot">
+  <p>Энд нийтлэгдэж буй бүх мэдээ нь эх сурвалжийн мэдээний хиймэл оюуны тусламжтай хийсэн товч хураангуй юм.
+  Бүрэн эхийг эх сурвалжийн холбоосоор уншина уу. Сүүлд шинэчилсэн: {{ updated|mntime }} (УБ цаг)</p>
+</footer>
+</body>
+</html>

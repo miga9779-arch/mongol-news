@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>{{ site_title }}</title>
+<description>Дэлхийн мэдээ монголоор, товчоор</description>
+<language>mn</language>
+{% for a in articles %}<item>
+<title>{{ a.title }}</title>
+<link>{{ a.link }}</link>
+<guid isPermaLink="false">{{ a.id }}</guid>
+<description>{{ a.summary }} (Эх сурвалж: {{ a.source_name }})</description>
+</item>
+{% endfor %}</channel></rss>

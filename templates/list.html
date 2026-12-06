@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ heading }} · {{ site_title }}{% endblock %}
+{% block content %}
+<h1>{{ heading }}</h1>
+{% if not articles %}<p class="empty">Одоогоор мэдээ алга.</p>{% endif %}
+<div class="grid">
+{% for a in articles %}
+  <article class="card" id="{{ a.id }}">
+    <div class="meta"><span class="cat">{{ a.category }}</span> · <time datetime="{{ a.published }}">{{ a.published|mntime }}</time></div>
+    <h2>{{ a.title }}</h2>
+    <p>{{ a.summary }}</p>
+    <div class="src">Эх сурвалж: <a href="{{ a.link }}" target="_blank" rel="noopener">{{ a.source_name }} ↗</a>
+      <span class="orig" title="Эх гарчиг">“{{ a.orig_title }}”</span></div>
+  </article>
+{% endfor %}
+</div>
+{% endblock %}

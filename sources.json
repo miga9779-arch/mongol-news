@@ -1,0 +1,8 @@
+[
+  {"id": "bbc",      "name": "BBC News",          "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+  {"id": "un",       "name": "UN News (НҮБ)",     "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
+  {"id": "dw",       "name": "Deutsche Welle",    "url": "https://rss.dw.com/rdf/rss-en-world"},
+  {"id": "france24", "name": "France 24",         "url": "https://www.france24.com/en/rss"},
+  {"id": "aljazeera","name": "Al Jazeera",        "url": "https://www.aljazeera.com/xml/rss/all.xml"},
+  {"id": "npr",      "name": "NPR",               "url": "https://feeds.npr.org/1004/rss.xml"}
+]
