@@ -161,7 +161,14 @@ def update(sources: list[dict]) -> None:
     if not new_items:
         return
 
-    client = anthropic.Anthropic()
+    key = os.environ.get("ANTHROPIC_API_KEY", "").strip().strip('"').strip("'")
+    if not key.startswith("sk-ant-") or not key.isascii() or any(c.isspace() for c in key):
+        print("[алдаа] ANTHROPIC_API_KEY буруу хэлбэртэй байна: 'sk-ant-'-ээр эхэлсэн, "
+              "зай болон монгол үсэггүй байх ёстой "
+              f"(урт={len(key)}, sk-ant- эхлэл={key.startswith('sk-ant-')}, "
+              f"ASCII={key.isascii()})", file=sys.stderr)
+        return
+    client = anthropic.Anthropic(api_key=key)
     added = 0
     for item in new_items:
         try:
