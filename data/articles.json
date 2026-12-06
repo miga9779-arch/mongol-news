@@ -1,5 +1,89 @@
 [
  {
+  "id": "6fa99fa370e5",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+  "orig_title": "Watch: Destruction as tornadoes hit southern US states",
+  "published": "2026-12-06T21:27:27+00:00",
+  "title": "АНУ-ын өмнөд мужуудад хар салхи эвдрэл сүйрэл тарьлаа",
+  "summary": "АНУ-ын өмнөд хэсгийн хэд хэдэн мужид олон тооны хар салхи (торнадо) бүртгэгджээ. Хар салхи Техас, Арканзас, Луизиана, Миссисипи мужуудад нүүрлэж, эвдрэл сүйрэл учруулсан байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-06T21:39:29.556570+00:00"
+ },
+ {
+  "id": "a8340d88faf9",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+  "orig_title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+  "published": "2026-12-06T21:19:03+00:00",
+  "title": "Гамбийн Ерөнхийлөгч Барроу гурав дахь удаагаа сонгогдлоо",
+  "summary": "Гамби улсын одоогийн Ерөнхийлөгч Адама Барроу ерөнхийлөгчийн сонгуульд ялалт байгуулж, гурав дахь бүрэн эрхийн хугацаагаа авлаа. Сонгуулийн дүнгээр Барроу нийт саналын 39 хувийг авч, сөрөг хүчний гол нэр дэвшигч Усайну Дарбог ялсан байна.",
+  "category": "Улс төр",
+  "created": "2026-12-06T21:39:33.846629+00:00"
+ },
+ {
+  "id": "0eeb73871005",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+  "orig_title": "Five children killed as landslide buries family home in Ecuador",
+  "published": "2026-12-06T21:17:08+00:00",
+  "title": "Эквадорт хөрсний гулсалт айлын байшинг булж, таван хүүхэд амиа алдлаа",
+  "summary": "Эквадорт хөрсний гулсалт нэгэн гэр бүлийн орон сууцыг булснаас таван хүүхэд амь үрэгджээ. Эль Ниньо үзэгдэлтэй холбоотой аадар бороо тус улсын эрэг орчмын бүсэд үерийг бас үүсгэсэн байна. Үерийн улмаас наад зах нь гурван хүн нас баржээ.",
+  "category": "Дэлхий",
+  "created": "2026-12-06T21:39:39.505434+00:00"
+ },
+ {
+  "id": "0f44f939ca86",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+  "orig_title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+  "published": "2026-12-06T21:14:16+00:00",
+  "title": "Катарын Ерөнхий сайд Трампын өрсөлдөгчидтэй харилцах хүсэлийг сайшаав",
+  "summary": "Катарын Ерөнхий сайд АНУ-ын Ерөнхийлөгч Дональд Трампыг өрсөлдөгч талуудтайгаа харилцаа тогтоох, яриа хэлэлцээ хийхэд бэлэн байдгийг нь сайшаажээ. Энэ талаар өөр дэлгэрэнгүй мэдээлэл өгөгдөөгүй байна.",
+  "category": "Улс төр",
+  "created": "2026-12-06T21:39:43.696186+00:00"
+ },
+ {
+  "id": "c46cd5135aac",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+  "orig_title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+  "published": "2026-12-06T21:07:38+00:00",
+  "title": "Бразилын Дээд шүүх Болсонарогийн ялыг бууруулж болох хуулийг дэмжлээ",
+  "summary": "Бразилын Дээд шүүх хуучин ерөнхийлөгч Жайр Болсонарогийн хорих ялыг багасгаж болзошгүй \"Ял тогтоох тухай хууль\"-ийг дэмжсэн шийдвэр гаргалаа. Уг хууль нь Бразилын ардчиллын эсрэг гэмт хэрэгт оногдуулах нэмэлт ялыг бууруулах боломж олгоно. Ерөнхийлөгч Лула да Силва энэ хуулийг эсэргүүцэж байсан ч шүүх дэмжлээ.",
+  "category": "Улс төр",
+  "created": "2026-12-06T21:39:48.978970+00:00"
+ },
+ {
+  "id": "02c545c01386",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+  "orig_title": "Eisenkot announces new government in Israel",
+  "published": "2026-12-06T21:05:56+00:00",
+  "title": "Гади Айзенкот Израильд шинэ засгийн газар байгуулснаа зарлав",
+  "summary": "Израилийн сөрөг хүчний удирдагч, «Яшар» намын дарга Гади Айзенкот онцгой байдлын шинэ засгийн газар байгуулснаа зарлалаа. Мэдээнд шинэ засгийн газрын бүрэлдэхүүн, байгуулагдсан нөхцөл байдлын талаар нэмэлт дэлгэрэнгүй мэдээлэл өгөөгүй байна.",
+  "category": "Улс төр",
+  "created": "2026-12-06T21:39:53.043509+00:00"
+ },
+ {
+  "id": "0d6cb3eadc1b",
+  "source_id": "npr",
+  "source_name": "NPR",
+  "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+  "orig_title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+  "published": "2026-12-06T20:46:57+00:00",
+  "title": "Гади Айзенкот Израилийн дараагийн Ерөнхий сайд болохоор боллоо",
+  "summary": "Израилийн сөрөг хүчний удирдагч Гади Айзенкот эвслийн засгийн газар байгуулахад шаардлагатай дэмжлэгийг авчээ. Ингэснээр Кнессетэд санал хураалт явуулах замыг нээж, түүнийг Израилийн 15 дахь Ерөнхий сайд болох боломжийг бүрдүүллээ.",
+  "category": "Улс төр",
+  "created": "2026-12-06T21:39:57.166194+00:00"
+ },
+ {
   "id": "4ed90247a17c",
   "source_id": "france24",
   "source_name": "France 24",
@@ -10,6 +94,18 @@
   "summary": "Мексикийн нийслэл Мехико болон улсын бусад хотод ням гарагт олон мянган хүн жагсаал хийж, бие даасан сонгуулийн байгууллага томилохыг шаардлаа. Энэ шаардлага 2027 оны зургадугаар сард болох хууль тогтоох байгууллагын чухал сонгуулийн өмнө гарч байна. Хурцадмал байдал нь авлигын хэргүүдийн мэдээлэл болон одоогийн дүрэм эрх баригч Морена намд давуу байдал олгож байна гэсэн буруутгалын дараа үүссэн байна.",
   "category": "Улс төр",
   "created": "2026-12-06T20:40:44.689639+00:00"
+ },
+ {
+  "id": "26d8497aa0de",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+  "orig_title": "How Myanmar was finally held accountable for genocide",
+  "published": "2026-12-06T20:25:29+00:00",
+  "title": "Мьянмарыг геноцидын хэрэгт хариуцлага хүлээлгэсэн нь",
+  "summary": "Олон улсын шүүхэд Мьянмарын эсрэг Гамби улсын гаргасан хэрэгт Гамбийн өмгөөлөгчөөр ажилласан Арсалан Сулеман түүхэн шийдвэр хэрхэн гарсныг тайлбарлав. Энэхүү хэрэг нь Мьянмарыг геноцидын хэрэгт хариуцлага хүлээлгэсэн чухал шийдвэр болсон юм.",
+  "category": "Дэлхий",
+  "created": "2026-12-06T21:40:01.230398+00:00"
  },
  {
   "id": "d505f6b901ed",
