@@ -1,5 +1,53 @@
 [
  {
+  "id": "c6a72370ccc6",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+  "orig_title": "Gambian president wins third term in tight election",
+  "published": "2026-12-06T18:53:33+00:00",
+  "title": "Гамбийн ерөнхийлөгч Адама Барроу гурав дахь удаагаа сонгогдлоо",
+  "summary": "Гамбид болсон ширүүн өрсөлдөөнтэй сонгуульд одоогийн ерөнхийлөгч Адама Барроу ялалт байгуулж, гурав дахь бүрэн эрхийн хугацаагаа авлаа. Сонгуулийн дүнгээс үзэхэд тэрээр гол өрсөлдөгч, хуучин дэд ерөнхийлөгч Усайну Дарбогоос бага зөрүүгээр түрүүлжээ.",
+  "category": "Улс төр",
+  "created": "2026-12-06T19:45:54.243262+00:00"
+ },
+ {
+  "id": "f4ff42915ca1",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+  "orig_title": "Flash floods tear through villages in Indonesia’s Aceh",
+  "published": "2026-12-06T18:48:24+00:00",
+  "title": "Индонезийн Ачех мужид гэнэтийн үер тосгонуудыг нөмрөв",
+  "summary": "Индонезийн Ачех мужид гэнэтийн үер болон хөрсний гулгалт дахин болж, тосгонуудыг хамарлаа. Энэ нь Суматра арлыг сүйрүүлсэн их үерээс хойш жилийн дараа болж байгаа юм.",
+  "category": "Байгаль орчин",
+  "created": "2026-12-06T19:45:58.089656+00:00"
+ },
+ {
+  "id": "83625adc4c2e",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+  "orig_title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+  "published": "2026-12-06T18:38:57+00:00",
+  "title": "Габриэлийн гоолоор Арсенал Тоттенхэмтэй 1:1-ээр тэнцэв",
+  "summary": "Арсенал Тоттенхэмийн талбайд 1:1-ээр тэнцэж, аваргын төлөөх өрсөлдөөнд дахин бүдэрлээ. Мохаммед Кудус гайхалтай цохилтоор Тоттенхэмийг тэргүүлэлд гаргасан. Харин 74 дэх минутад Габриэль толгойгоор гоол оруулж, багтаа нэг оноо авч үлдлээ.",
+  "category": "Спорт",
+  "created": "2026-12-06T19:46:03.063731+00:00"
+ },
+ {
+  "id": "c0129ac472e1",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+  "orig_title": "Why are right-wing parties winning more votes in Europe?",
+  "published": "2026-12-06T18:25:05+00:00",
+  "title": "Европт баруун жигүүрийн намууд яагаад илүү санал авч байна вэ?",
+  "summary": "Европын холбооны хэмжээнд баруун жигүүрийн намуудын авч буй саналын хувь өсөж байна. Энэ чиг хандлагын шалтгааныг тодруулах асуудал хөндөгдөж байгаа ч өгөгдсөн мэдээнд нарийвчилсан тайлбар, тоо баримт дурдагдаагүй байна.",
+  "category": "Улс төр",
+  "created": "2026-12-06T19:46:06.532556+00:00"
+ },
+ {
   "id": "1a2e61ec1207",
   "source_id": "aljazeera",
   "source_name": "Al Jazeera",
