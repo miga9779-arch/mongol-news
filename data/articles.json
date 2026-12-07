@@ -1,5 +1,89 @@
 [
  {
+  "id": "5b7ca63d523e",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+  "orig_title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+  "published": "2026-12-07T04:25:00+00:00",
+  "title": "Уолл-стрит өдөрт 23 цаг арилжаа явуулж эхэллээ, Азид нээгдэв",
+  "summary": "АНУ-ын хувьцааны арилжааг өдөрт 23 цаг явуулах шинэ тогтолцоо Азид эхэллээ. Ингэснээр Азийн гол санхүүгийн төвүүдийн хөрөнгө оруулагчид АНУ-ын хувьцааг өөрсдийн ажлын цагаар арилжаалах нь хялбар болжээ.",
+  "category": "Эдийн засаг",
+  "created": "2026-12-07T05:08:36.904526+00:00"
+ },
+ {
+  "id": "1a1430ca73f6",
+  "source_id": "france24",
+  "source_name": "France 24",
+  "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
+  "orig_title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
+  "published": "2026-12-07T04:18:43+00:00",
+  "title": "Малайз Мьянмар руу цагаачдыг буцаах хоёр дахь шатыг эхлүүлэв",
+  "summary": "Малайз улс Даваа гарагт иргэний дайн үргэлжилж буй Мьянмар руу цагаачдыг буцаах хоёр дахь шатыг эхлүүлжээ. Хүний эрхийн байгууллагууд энэхүү төлөвлөгөө нь эх орондоо буцаагдсан цагаачдын аюулгүй байдалд эрсдэл учруулж болзошгүй гэж санаа зовниж байна. Цагаачдыг тээвэрлэсэн дор хаяж 20 автобус Лумут дахь тэнгисийн цэргийн баазад орж ирсэн бөгөөд тэд дараа нь Мьянмарын тэнгисийн цэргийн хөлөг онгоцонд суух төлөвтэй байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T05:08:43.566385+00:00"
+ },
+ {
+  "id": "713f081bbeb2",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+  "orig_title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+  "published": "2026-12-07T04:02:28+00:00",
+  "title": "Эквадор Чилийн дарангуйллын үеийн аллагад холбогдсон экс цагдаа баривчиллаа",
+  "summary": "Эквадорын эрх баригчид Чилийн цагдаагийн байгууллагын тэтгэвэрт гарсан хошууч асан нэгэн хүнийг баривчилжээ. Эквадорын Дотоод хэргийн сайдын мэдэгдсэнээр уг этгээдийг 53 жилийн өмнө, Чилийн дарангуйллын үед үйлдэгдсэн аллагын хэргээр эрэн сурвалжилж байсан аж.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T05:08:50.773774+00:00"
+ },
+ {
+  "id": "4815b8a76186",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+  "orig_title": "US admits F-16 shot down by ‘friendly fire’",
+  "published": "2026-12-07T03:38:10+00:00",
+  "title": "АНУ F-16 онгоцоо өөрсдийн галд оносныг хүлээн зөвшөөрөв",
+  "summary": "АНУ-ын арми өөрийн нисэх онгоц санамсаргүйгээр Америкийн F-16 сөнөөгч онгоцыг буудаж унагасныг баталжээ. Уг хэрэг явдлыг «нөхөрсөг гал» буюу өөрийн талын буудлагын улмаас болсон гэж мэдэгджээ.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T05:08:56.879770+00:00"
+ },
+ {
+  "id": "33ed55a62aaf",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+  "orig_title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+  "published": "2026-12-07T03:24:48+00:00",
+  "title": "Хезболлагийн дэмжигчид Бейрутын нисэх онгоцны буудлын замаас ухарч эхлэв",
+  "summary": "Бейрут хотод жагсаал зургаа дахь шөнөдөө үргэлжилж байхад Хезболлагийн дэмжигчид нисэх онгоцны буудал руу явдаг гол замаас ухарч эхэлжээ. Энэ нь тус бүлэглэл уг замыг дахин нээхийг уриалсны дараа болсон байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T05:09:01.557492+00:00"
+ },
+ {
+  "id": "65fefbf82f02",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+  "orig_title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+  "published": "2026-12-07T03:15:58+00:00",
+  "title": "Малайзын агаарын тээврийн MH370 нислэгийн эрэл дахин эхэллээ",
+  "summary": "Сураггүй алга болсон Малайзын агаарын тээврийн компанийн MH370 нислэгийн эрэл хайгуулын ажил дахин эхэлжээ. Малайз улсын Тээврийн яамны мэдээлснээр эрэл хайгуулыг нийт 60 хоногийн хугацаанд үе шаттайгаар, тасалдалтайгаар явуулна.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T05:09:06.418951+00:00"
+ },
+ {
+  "id": "c37cf770d205",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+  "orig_title": "Death toll in central Nigeria village attacks rises to 98",
+  "published": "2026-12-07T03:04:49+00:00",
+  "title": "Нигерийн төвд тосгонд болсон халдлагын улмаас амь үрэгдэгсдийн тоо 98 хүрэв",
+  "summary": "Нигерийн төв хэсгийн тосгонуудад үйлдэгдсэн халдлагын улмаас амь үрэгдэгсдийн тоо 98-д хүрчээ. Орон нутгийн удирдагчийн мэдээлснээр халдлагын дараа өөр өөр газраас нэмэлт цогцос илэрсэн байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T05:09:10.507513+00:00"
+ },
+ {
   "id": "0851ba76c2dd",
   "source_id": "aljazeera",
   "source_name": "Al Jazeera",
@@ -48,6 +132,18 @@
   "created": "2026-12-07T03:31:52.241454+00:00"
  },
  {
+  "id": "4cfc410eeb9f",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+  "orig_title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+  "published": "2026-12-07T01:35:32+00:00",
+  "title": "Сураггүй болсон MH370 онгоцны эрэл дахин эхэлжээ",
+  "summary": "Малайзын агаарын тээврийн компанийн 2014 онд сураггүй алга болсон MH370 онгоцны эрэл хайгуулын ажил дахин эхэлснийг зорчигчдын ар гэрийнхэн мэдэгдлээ. Ар гэрийнхэн итгэл найдвараа алдаагүй байгаагаа илэрхийлжээ. Тус онгоц алга болсны дараа нисэхийн түүхэн дэх хамгийн том эрэл хайгуулын ажиллагааны нэг өрнөж байжээ.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T05:09:16.311291+00:00"
+ },
+ {
   "id": "c5f86405d45c",
   "source_id": "aljazeera",
   "source_name": "Al Jazeera",
@@ -70,6 +166,18 @@
   "summary": "Израилийн улс төрч Гади Айзенкот шинэ засгийн газраа парламентад танилцуулахад бэлэн болсноо мэдэгдлээ. Энэ алхам нь Ерөнхий сайд Биньямин Нетаньяхугийн засаглалыг зогсоож болзошгүй юм.",
   "category": "Улс төр",
   "created": "2026-12-07T02:13:55.726688+00:00"
+ },
+ {
+  "id": "cc7e915e9ff7",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+  "orig_title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+  "published": "2026-12-07T01:20:04+00:00",
+  "title": "Харри Поттерын шинэ цуврал: жүжигчид шинэ үйл явдал, Хогвартсын талаар ярилаа",
+  "summary": "Харри Поттерын шинэ телевизийн цувралын жүжигчид зураг авалтын талбай дээр ярилцлага өгчээ. Тэд цувралд шинэ үйл явдлын шугамууд болон Хогвартсын урьд өмнө үзүүлж байгаагүй хэсгүүд гарах талаар ярьсан байна.",
+  "category": "Соёл",
+  "created": "2026-12-07T05:09:25.274141+00:00"
  },
  {
   "id": "d3b1aaddf368",
@@ -106,6 +214,18 @@
   "summary": "АНУ-ын арми Карибын тэнгист завь руу дахин цохилт өгснөөр хоёр хүн амь үрэгджээ. Ерөнхийлөгч Дональд Трампын 2025 оны есдүгээр сараас эхлүүлсэн завь руу цохилт өгөх кампанит ажлын улмаас амь үрэгдэгсдийн тоо 250 гаруйд хүрээд байна.",
   "category": "Дэлхий",
   "created": "2026-12-07T02:14:10.242410+00:00"
+ },
+ {
+  "id": "8da72acf0f26",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+  "orig_title": "India wants to be a chip powerhouse. What's standing in its way?",
+  "published": "2026-12-07T00:28:13+00:00",
+  "title": "Энэтхэг хагас дамжуулагчийн томоохон үйлдвэрлэгч болохыг зорьж байна",
+  "summary": "Энэтхэг улс чип буюу хагас дамжуулагчийн үйлдвэрлэлээр дэлхийд тэргүүлэгчдийн нэг болохыг зорьж байна. Засгийн газар энэ салбарыг хөгжүүлэх талаар идэвхтэй ажиллаж байгаа ч Тайвань, Өмнөд Солонгос зэрэг тэргүүлэгч орнуудыг гүйцэхэд цаг хугацаа шаардлагатай гэж шинжээчид үзэж байна.",
+  "category": "Технологи",
+  "created": "2026-12-07T05:09:29.326587+00:00"
  },
  {
   "id": "01c581274e2e",
