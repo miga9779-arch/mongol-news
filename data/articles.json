@@ -1,5 +1,77 @@
 [
  {
+  "id": "2aa0abbba54c",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
+  "orig_title": "Mexico raises minimum wage by 10.5 percent for 2027",
+  "published": "2026-12-07T20:28:30+00:00",
+  "title": "Мексик 2027 оны хөдөлмөрийн доод хөлсийг 10.5 хувиар нэмэгдүүлэв",
+  "summary": "Мексик улс 2027 оны хөдөлмөрийн хөлсний доод хэмжээг 10.5 хувиар нэмэгдүүлэхээр боллоо. Энэхүү нэмэгдэл нь иргэдийн амьжиргааны түвшинг дээшлүүлэх бодлогын үргэлжлэл юм. Харин бизнес эрхлэгчид хөдөлмөрийн зардал өсөж байгаад санаа зовниж буйгаа илэрхийлж байна.",
+  "category": "Эдийн засаг",
+  "created": "2026-12-07T20:41:46.758259+00:00"
+ },
+ {
+  "id": "a9808e31936e",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
+  "orig_title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+  "published": "2026-12-07T20:17:46+00:00",
+  "title": "COVID-19-ийн шинэ «Perijove» хувилбар олон оронд тархжээ",
+  "summary": "COVID-19 вирусын хурдацтай тархаж буй хамгийн сүүлийн хувилбар болох «Perijove» дор хаяж 18 улсад илэрчээ. Түүнчлэн АНУ-ын 30 мужид энэ хувилбар бүртгэгдсэн байна.",
+  "category": "Эрүүл мэнд",
+  "created": "2026-12-07T20:41:50.492038+00:00"
+ },
+ {
+  "id": "ecae778e2971",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
+  "orig_title": "Is Pakistan able to stem rising security threats in Balochistan?",
+  "published": "2026-12-07T20:07:33+00:00",
+  "title": "Пакистан Белужистан дахь аюулгүй байдлын өсөн нэмэгдэж буй заналыг таслан зогсоож чадах уу?",
+  "summary": "Пакистаны Белужистан мужид томоохон уул уурхайн төсөл рүү халдлага үйлдэгдсэний дараа салан тусгаарлагчдын хүчирхийллийг таслан зогсоох чадварын талаар асуулт хөндөгдсөөр байна. Бүс нутагт аюулгүй байдлын заналхийлэл нэмэгдэж буй нь эрх баригчдын анхаарлын төвд байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T20:41:56.121360+00:00"
+ },
+ {
+  "id": "50561c1abb03",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
+  "orig_title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
+  "published": "2026-12-07T20:01:14+00:00",
+  "title": "Вашингтоны хууль тогтоогчид шинэ ардчилсан засаг даргуудыг Үндэсний гвардаа татахыг уриалав",
+  "summary": "Вашингтон хотын хууль тогтоогчид шинээр сонгогдсон Ардчилсан намын муж улсын засаг даргуудад хандан АНУ-ын Үндэсний гвардийн цэргээ нийслэлээс татан авахыг уриаллаа. Ерөнхийлөгч Трамп Вашингтонд цэрэг байршуулахдаа голчлон Бүгд найрамдах намын засаг дарга нарын дэмжлэгт тулгуурлаж ирсэн. Харин завсрын сонгуулийн дүнд зарим мужийн удирдлага солигдсон юм.",
+  "category": "Улс төр",
+  "created": "2026-12-07T20:42:02.564730+00:00"
+ },
+ {
+  "id": "50274eec0fc8",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
+  "orig_title": "Trial begins for US soldier in Maduro betting scandal",
+  "published": "2026-12-07T20:00:21+00:00",
+  "title": "Мадурогийн бооцооны дуулианд холбогдсон АНУ-ын цэргийн шүүх хурал эхэллээ",
+  "summary": "Венесуэлийн Николас Мадуротой холбоотой бооцооны дуулианд холбогдсон АНУ-ын цэргийн албан хаагчийн шүүх хурал эхэллээ. Прокурорууд түүнийг Polymarket платформ дээр дотоод мэдээлэл ашиглан арилжаа хийсэн, цахим залилан үйлдсэн, мөн нууцын зэрэглэлтэй мэдээллийг зүй бусаар ашигласан гэж буруутгаж байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T20:42:07.834408+00:00"
+ },
+ {
+  "id": "d976a396eed0",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss",
+  "orig_title": "Murderer swaps places with daughter to escape Belgian prison",
+  "published": "2026-12-07T19:55:59+00:00",
+  "title": "Бельгид хүн амины хэрэгтэн охинтойгоо байраа сольж шоронгоос оргожээ",
+  "summary": "Бельгид хүн амины хэргээр ял эдэлж байсан 44 настай Жессика Ланчини шоронгоос оргосон байна. Тэрээр 15 настай охинтойгоо хувцсаа сольж, түүний оронд шоронгоос гарчээ.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T20:42:11.806219+00:00"
+ },
+ {
   "id": "aef424c7ec24",
   "source_id": "aljazeera",
   "source_name": "Al Jazeera",
