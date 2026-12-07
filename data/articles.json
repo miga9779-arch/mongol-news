@@ -1,5 +1,65 @@
 [
  {
+  "id": "c5f86405d45c",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+  "orig_title": "Eisenkot wants to be different from Netanyahu",
+  "published": "2026-12-07T01:24:56+00:00",
+  "title": "Айзенкот Нетаньяхуг солих зорилготой, Израилийн улс төрд эргэлтийн цэг",
+  "summary": "Израилийн улс төрч Гади Айзенкот Ерөнхий сайд Биньямин Нетаньяхуг солих зорилт тавьж, түүнээс ялгаатай байхыг эрмэлзэж байна. Улс төрийн шинжээч Марван Бишарагийн үзэж буйгаар Айзенкотын энэ оролдлого Израилийн улс төрд эргэлтийн цэг болж байна.",
+  "category": "Улс төр",
+  "created": "2026-12-07T02:13:52.119402+00:00"
+ },
+ {
+  "id": "dfeb4c0a3aaf",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+  "orig_title": "Context as Eisenkot says he has formed a new government in Israel",
+  "published": "2026-12-07T01:22:26+00:00",
+  "title": "Гади Айзенкот Израильд шинэ засгийн газар байгуулснаа мэдэгдэв",
+  "summary": "Израилийн улс төрч Гади Айзенкот шинэ засгийн газраа парламентад танилцуулахад бэлэн болсноо мэдэгдлээ. Энэ алхам нь Ерөнхий сайд Биньямин Нетаньяхугийн засаглалыг зогсоож болзошгүй юм.",
+  "category": "Улс төр",
+  "created": "2026-12-07T02:13:55.726688+00:00"
+ },
+ {
+  "id": "d3b1aaddf368",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+  "orig_title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+  "published": "2026-12-07T01:14:39+00:00",
+  "title": "Израилийн сөрөг хүчний удирдагч Айзенкот засгийн газар бүрдүүллээ",
+  "summary": "Израилийн сөрөг хүчний удирдагч Гади Айзенкот шинэ засгийн газраа бүрдүүлжээ. Израилийн парламент Кнессет энэ долоо хоногт хуралдаж, Айзенкотын засгийн газрыг батлах эсэх асуудлаар санал хураана. Хэрэв батлагдвал энэ нь Биньямин Нетаньяхугийн улс төрийн карьерын төгсгөл болж магадгүй юм.",
+  "category": "Улс төр",
+  "created": "2026-12-07T02:14:00.113215+00:00"
+ },
+ {
+  "id": "c2be529a29b1",
+  "source_id": "bbc",
+  "source_name": "BBC News",
+  "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+  "orig_title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+  "published": "2026-12-07T00:45:21+00:00",
+  "title": "Хормузын ойролцоо АНУ-ын F-16 онгоцыг өөрсдийн онгоц андуурч сөнөөжээ",
+  "summary": "Хормузын хоолойн ойролцоо унасан F-16 сөнөөгч онгоцыг АНУ-ын өөр нэгэн нисэх хэрэгсэл санамсаргүйгээр онилсон нь «өөрсдийн галд өртсөн» тохиолдол байсныг АНУ-ын арми мэдэгдлээ. Нисгэгч онгоцноос катапультаар гарч, нисгэгчгүй завиар аврагджээ.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T02:14:05.473294+00:00"
+ },
+ {
+  "id": "7ed07c2399f2",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+  "orig_title": "US military launches another boat strike in Caribbean Sea, killing two",
+  "published": "2026-12-07T00:40:11+00:00",
+  "title": "АНУ-ын арми Карибын тэнгист завь руу дахин цохилт өгч, хоёр хүн амь үрэгдэв",
+  "summary": "АНУ-ын арми Карибын тэнгист завь руу дахин цохилт өгснөөр хоёр хүн амь үрэгджээ. Ерөнхийлөгч Дональд Трампын 2025 оны есдүгээр сараас эхлүүлсэн завь руу цохилт өгөх кампанит ажлын улмаас амь үрэгдэгсдийн тоо 250 гаруйд хүрээд байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T02:14:10.242410+00:00"
+ },
+ {
   "id": "01c581274e2e",
   "source_id": "bbc",
   "source_name": "BBC News",
