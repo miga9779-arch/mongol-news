@@ -1,5 +1,65 @@
 [
  {
+  "id": "aef424c7ec24",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/whats-the-endgame-for-manchester-city-and-the-premier-league?traffic_source=rss",
+  "orig_title": "What’s the endgame for Manchester City and the Premier League?",
+  "published": "2026-12-07T18:33:04+00:00",
+  "title": "Манчестер Сити ба Премьер лигийн хуулийн маргаан хаашаа хандах вэ?",
+  "summary": "Английн Премьер лиг болон Манчестер Сити клубын хоорондох хуулийн маргаан үргэлжилсээр байна. Сүүлийн үеийн хэргийн явцад \"хуурамч\" гэрээ, \"найдваргүй гэрчүүд\" зэрэг асуудал олны анхаарлыг татжээ. Энэхүү маргаан эцэст нь ямар үр дүнд хүрэх нь тодорхойгүй хэвээр байна.",
+  "category": "Спорт",
+  "created": "2026-12-07T19:02:36.866064+00:00"
+ },
+ {
+  "id": "d50712385d8a",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss",
+  "orig_title": "Accenture fires Americas CEO over undisclosed employee relationship",
+  "published": "2026-12-07T18:31:56+00:00",
+  "title": "Accenture компани Америк тивийн гүйцэтгэх захирлаа ажлаас халлаа",
+  "summary": "Accenture компани Америк тив хариуцсан гүйцэтгэх захирал Уолшийг ажилтантайгаа хувийн харилцаатай байснаа мэдэгдээгүй хэмээн ажлаас нь халжээ. Уолш ажилтантайгаа хувийн харилцаатай байснаа нуусан нь илэрсэн гүйцэтгэх захирлуудын хамгийн сүүлийн тохиолдол боллоо.",
+  "category": "Эдийн засаг",
+  "created": "2026-12-07T19:02:41.003997+00:00"
+ },
+ {
+  "id": "ab93239d1884",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino?traffic_source=rss",
+  "orig_title": "UN increases 2027 aid appeal citing Ebola and El Nino",
+  "published": "2026-12-07T18:18:48+00:00",
+  "title": "НҮБ 2027 оны хүмүүнлэгийн тусламжийн хүсэлтээ нэмэгдүүллээ",
+  "summary": "НҮБ Эбола вирус болон Эль-Ниньо үзэгдлийг шалтгаан болгон 2027 оны хүмүүнлэгийн тусламжийн хүсэлтээ нэмэгдүүлжээ. НҮБ болон түүний түншүүд 41 оронд 148 сая хүнд тусламж хүргэхээр зорьж байна. Энэ нь энэ оны зорилтоос 13 сая хүнээр илүү юм.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T19:02:45.291131+00:00"
+ },
+ {
+  "id": "0b66b4721889",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/sports/2026/12/7/star-pitcher-found-guilty-in-mlb-spot-fixing-trial?traffic_source=rss",
+  "orig_title": "Star pitcher found guilty in MLB ‘spot-fixing’ trial",
+  "published": "2026-12-07T18:10:09+00:00",
+  "title": "MLB-ийн од шидэгч бооцооны луйврын хэрэгт гэм буруутай нь тогтоогдов",
+  "summary": "Кливленд Гардианс багийн шидэгч Эммануэль Класе Америкийн бейсболын дээд лиг (MLB)-т холбогдох «spot-fixing» буюу тоглолтын тодорхой үйлдлийг урьдчилан тохирох хэргээр шүүхээр гэм буруутай нь тогтоогдлоо. Тэрээр бейсболын шидэлт дээр тавигдсан бооцоог залилан тохиролцсон хэрэгт буруутгагдаж байжээ.",
+  "category": "Спорт",
+  "created": "2026-12-07T19:02:49.981917+00:00"
+ },
+ {
+  "id": "00295cb66ab6",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
+  "orig_title": "Gadi Eisenkot’s poisoned chalice",
+  "published": "2026-12-07T18:02:04+00:00",
+  "title": "Гади Айзенкот хүнд өв залгамжлах нь",
+  "summary": "Израилийн Ерөнхий сайд болохоор хүлээгдэж буй Гади Айзенкот эмзэг эвслийн засгийн газрыг залгамжлах гэж байна. Түүнд гүнзгий хуваагдсан нийгэм, бүс нутгийн мөргөлдөөнд татагдан орсон улсыг удирдах сорилт тулгарч байна.",
+  "category": "Улс төр",
+  "created": "2026-12-07T19:02:54.087774+00:00"
+ },
+ {
   "id": "980c54b5310b",
   "source_id": "aljazeera",
   "source_name": "Al Jazeera",
@@ -492,6 +552,18 @@
   "created": "2026-12-07T17:59:04.485127+00:00"
  },
  {
+  "id": "561bd8ce35ae",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+  "orig_title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+  "published": "2026-12-07T14:09:42+00:00",
+  "title": "НҮБ-ын тэргүүн хүмүүнлэгийн эрх зүйд «бүрэн хэмжээний халдлага» болж байна гэв",
+  "summary": "НҮБ-ын Ерөнхий нарийн бичгийн дарга Антонио Гутерреш дэлхий нийт хүмүүнлэгийн олон улсын эрх зүйд бүрэн хэмжээний халдлагатай нүүр тулж байна гэж анхааруулжээ. Тэрээр Газаас Украин хүртэлх дэлхийн өнцөг булан бүрт өрнөж буй мөргөлдөөнүүдэд энгийн иргэдийг хамгаалах хуулийг үл тоомсорлож буйг буруушаав.",
+  "category": "Дэлхий",
+  "created": "2026-12-07T19:02:59.083918+00:00"
+ },
+ {
   "id": "2063dcbd9e17",
   "source_id": "france24",
   "source_name": "France 24",
@@ -646,6 +718,18 @@
   "summary": "Германы Гадаад хэргийн сайд Бээжинд айлчилж байна. Айлчлалын үеэр хоёр орны худалдааны тэнцвэргүй байдал, газрын ховор элементийн нийлүүлэлтэд хандах асуудал гол сэдэв болж байна. Мөн Хятад Орост дэмжлэг үзүүлж буй асуудал хэлэлцүүлгийн төвд байна. Эдгээр зөрчлөөс болж Герман, Хятадын дипломат харилцаа гацаанд ороод байна.",
   "category": "Улс төр",
   "created": "2026-12-07T14:30:20.101476+00:00"
+ },
+ {
+  "id": "3d95cc02927c",
+  "source_id": "france24",
+  "source_name": "France 24",
+  "link": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+  "orig_title": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
+  "published": "2026-12-07T13:08:27+00:00",
+  "title": "АНУ-ын таван хөрөнгийн биржид 23 цагийн арилжаа эхэллээ",
+  "summary": "АНУ-ын Насдак зэрэг таван хөрөнгийн биржид энэ даваа гарагаас хувьцааны бараг тасралтгүй арилжаа нэвтэрлээ. Хөрөнгө оруулагчид дэлхийн томоохон компаниудын хувьцааг долоо хоногийн таван өдөр, өдөрт 23 цагийн турш худалдан авч, зарах боломжтой болжээ. Энэ өөрчлөлтийг ажлын цагаараа АНУ-ын хувьцаа арилжихыг хүсэж байсан Азийн хөрөнгө оруулагчид хүлээж байв. Мөн Хормузын хоолойд халдлага идэвхжсэнээр нефтийн нийлүүлэлт буурч, Францын тэрбумтан Винсент Боллоре авлигын хэргээр шүүхэд дуудагдаж байна.",
+  "category": "Эдийн засаг",
+  "created": "2026-12-07T19:03:06.012195+00:00"
  },
  {
   "id": "738ce12f3b64",
