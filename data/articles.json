@@ -1,5 +1,65 @@
 [
  {
+  "id": "81021cdc11f0",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+  "orig_title": "Australia’s business conditions plummet amid recession fears, survey finds",
+  "published": "2026-12-08T04:32:37+00:00",
+  "title": "Австралийн бизнесийн нөхцөл огцом муудаж, эдийн засгийн уналтын болгоомжлол нэмэгдэв",
+  "summary": "Австралийн Үндэсний банкны (NAB) судалгаагаар тус улсын бизнесийн нөхцөл огцом муудсан байна. COVID-19 цар тахлын үеийг эс тооцвол энэ нь дэлхийн санхүүгийн хямралаас хойших хамгийн сул үзүүлэлт юм. Эдийн засгийн уналт нүүрлэж болзошгүй гэсэн болгоомжлол нэмэгдэж буй үед энэхүү судалгааны үр дүн гарчээ.",
+  "category": "Эдийн засаг",
+  "created": "2026-12-08T04:58:10.026826+00:00"
+ },
+ {
+  "id": "e77353dec63d",
+  "source_id": "france24",
+  "source_name": "France 24",
+  "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+  "orig_title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
+  "published": "2026-12-08T04:23:41+00:00",
+  "title": "Трамп засгийн газар хаагдвал цэрэг татах, Украины санхүүжилтийг танахаар сүрдүүлэв",
+  "summary": "АНУ-ын Ерөнхийлөгч Дональд Трамп даваа гарагт Конгресс Христийн Мэндэлсний Баярын үеэр засгийн газрын үйл ажиллагаа зогсохоос сэргийлж чадахгүй бол Ази, Европоос Америкийн цэргийг татна гэж сүрдүүлэв. Мөн тэрээр Украинд олгох санхүүжилтийг цаашид танахаа мэдэгджээ.",
+  "category": "Улс төр",
+  "created": "2026-12-08T04:58:14.959512+00:00"
+ },
+ {
+  "id": "3f10dc4b88e8",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+  "orig_title": "New York subway teens face murder over Chinese immigrant death",
+  "published": "2026-12-08T04:08:12+00:00",
+  "title": "Нью-Йоркт хятад цагаач тогоочийн үхэлд холбогдуулан өсвөр насныханд аллагын хэрэг",
+  "summary": "АНУ-ын Нью-Йорк хотын Бруклин дүүргийн прокурор хятад гаралтай цагаач тогооч \"Жеки\"-г зодож амь насыг нь хохироосон хэрэгт 17 настай өсвөр насны хүүг аллагын хэргээр яллаж байна. Мэдээллээр хэрэг метронд холбогдох бөгөөд хэд хэдэн өсвөр насныхан аллагын хэрэгт татагдах төлөвтэй байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-08T04:58:20.796310+00:00"
+ },
+ {
+  "id": "2ed5320865d8",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+  "orig_title": "Brazilian scientists discover world’s largest tropical marine forest",
+  "published": "2026-12-08T04:00:16+00:00",
+  "title": "Бразилийн эрэгт дэлхийн хамгийн том халуун бүсийн далайн ойг илрүүлэв",
+  "summary": "Бразилийн эрдэмтэд тус улсын эргийн ойролцоо орших дэлхийн хамгийн том халуун бүсийн далайн ойн зураглалыг гаргасан гэж мэдэгдлээ. Эрдэмтдийн хэлснээр энэхүү далайн ой нь халуун бүсэд илрүүлсэн ийм төрлийн ойнуудаас хамгийн томд тооцогдож байна.",
+  "category": "Шинжлэх ухаан",
+  "created": "2026-12-08T04:58:24.653929+00:00"
+ },
+ {
+  "id": "a99fcd20948e",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+  "orig_title": "UK to enforce under-16 social media ban from May 2027",
+  "published": "2026-12-08T03:26:32+00:00",
+  "title": "Их Британи 2027 оны 5-р сараас 16 хүртэлх насныханд сошиал медиаг хориглоно",
+  "summary": "Их Британи 16 нас хүрээгүй хүүхдүүдийн нийгмийн сүлжээ ашиглахыг хориглох шийдвэрийг 2027 оны 5-р сараас мөрдөж эхлэхээ мэдэгдлээ. Засгийн газрын мэдээлснээр, шаардлагыг биелүүлээгүй платформууд холбогдох дэлхийн орлогынхоо 10 хүртэлх хувьтай тэнцэх торгууль төлөх юм.",
+  "category": "Технологи",
+  "created": "2026-12-08T04:58:30.015252+00:00"
+ },
+ {
   "id": "ef63b480f546",
   "source_id": "france24",
   "source_name": "France 24",
