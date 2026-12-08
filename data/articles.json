@@ -1,5 +1,41 @@
 [
  {
+  "id": "1b044905b0b1",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+  "orig_title": "NASA reveals breathtaking first images from Roman Space Telescope",
+  "published": "2026-12-08T00:26:24+00:00",
+  "title": "НАСА Роман сансрын дурангийн анхны зургуудыг нийтэллээ",
+  "summary": "НАСА Роман сансрын дурангаар авсан анхны зургуудаа олон нийтэд танилцууллаа. Зургуудад Сүүн замын төв хэсэг болон алс холын галактикууд харагдаж байна.",
+  "category": "Шинжлэх ухаан",
+  "created": "2026-12-08T00:55:30.548965+00:00"
+ },
+ {
+  "id": "52736dff983b",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+  "orig_title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+  "published": "2026-12-08T00:00:00+00:00",
+  "title": "Иран «жинхэнэ энх тайван»-ы хэлэлцээр хүсч байна; Эр-Риядын дээгүүр пуужин сөнөөв",
+  "summary": "Ираны Гадаад хэргийн сайд «жинхэнэ энх тайвныг» баталгаажуулах хэлэлцээр байгуулахыг уриаллаа. Тэрбээр Иран хүчтэй хариу цохилт өгөхөд бэлэн байгааг мөн анхааруулжээ. Үүний зэрэгцээ Саудын Арабын нийслэл Эр-Риядын агаарт пуужин сөнөөгдсөн тухай мэдээлэгдэв.",
+  "category": "Дэлхий",
+  "created": "2026-12-08T00:55:35.981479+00:00"
+ },
+ {
+  "id": "edb551cdb0a0",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+  "orig_title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+  "published": "2026-12-07T23:28:56+00:00",
+  "title": "Йорданд болсон бага хуралд 133 улс дайны дүрмийг сахих амлалт өглөө",
+  "summary": "Йорданд болсон олон улсын бага хурлын үеэр 133 улс дайны дүрмийг сахин мөрдөх тухай тунхаглалд гарын үсэг зурлаа. Мьянмар болон Израиль энэхүү тунхаглалд нэгдээгүй байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-08T00:55:39.994083+00:00"
+ },
+ {
   "id": "254f134d6704",
   "source_id": "npr",
   "source_name": "NPR",
