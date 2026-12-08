@@ -1,5 +1,53 @@
 [
  {
+  "id": "fa609b9d0e65",
+  "source_id": "france24",
+  "source_name": "France 24",
+  "link": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+  "orig_title": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
+  "published": "2026-12-08T01:52:27+00:00",
+  "title": "Nvidia гол гэрээгээ батлуулахын тулд Хятадын нууц нөхцөлийг зөвшөөрчээ",
+  "summary": "АНУ-ын Конгресст өгсөн мэдүүлгийг Даваа гариг нийтэлснээр Nvidia компани чухал гэрээндээ Хятадын зохицуулагчдын зөвшөөрөл авахын тулд олон нийтэд ил болоогүй нөхцөлүүдийг хүлээн зөвшөөрсөн нь тодорхой болжээ. Энэ мэдээлэл компанийн гүйцэтгэх захирал Женсен Хуанг дахин байцаалт өгөхөөс хэдхэн хоногийн өмнө ил болсон юм. Хуангаас АНУ-ын тагнуулынхан Хятадын төлөө тагнуул хийсэн гэж сэжиглэсэн нэгэн удирдах албан тушаалтантай харилцаатай байсантай холбоотой үндэсний аюулгүй байдлын асуудлаар асуулга авах юм.",
+  "category": "Технологи",
+  "created": "2026-12-08T02:18:33.630152+00:00"
+ },
+ {
+  "id": "fe5eb9506d1b",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+  "orig_title": "The Nigerian girls filming their way back to school",
+  "published": "2026-12-08T01:52:11+00:00",
+  "title": "Нигерийн охид кино хийж, сургуульдаа эргэн очих замаа тэмцэж байна",
+  "summary": "Нигерийн хойд хэсэгт өсвөр насны охид кино бүтээж, хүүхэд гэрлэлтийн эсрэг дуу хоолойгоо өргөж байна. Тэд бүтээлээрээ дамжуулан охидын боловсрол эзэмших эрхийг хамгаалахыг уриалж байна.",
+  "category": "Соёл",
+  "created": "2026-12-08T02:18:38.450740+00:00"
+ },
+ {
+  "id": "c91527761385",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+  "orig_title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+  "published": "2026-12-08T01:44:35+00:00",
+  "title": "АНУ-ын хууль тогтоогчид Nvidia-ийн ерөнхий хуульчийн ярилцлагын бичвэрийг нийтэлжээ",
+  "summary": "АНУ-ын Төлөөлөгчдийн танхимын гишүүд Nvidia компанийн ерөнхий хуульч Тим Тетертэй хийсэн ярилцлагын бичвэрийг олон нийтэд нээлттэй болголоо. Тетерийн мэдүүлэгт Nvidia компани тооцооллын чиглэлийн Megaspeed компанийг хэрхэн шалгаж, хянасан тухай мэдээлэл багтжээ.",
+  "category": "Технологи",
+  "created": "2026-12-08T02:18:42.650822+00:00"
+ },
+ {
+  "id": "70b50fe72d63",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+  "orig_title": "German parties back unified candidate in state vote to block far-right AfD",
+  "published": "2026-12-08T01:27:35+00:00",
+  "title": "Германы намууд хэт барууны AfD-г хаахаар нэгдсэн нэр дэвшигч дэмжив",
+  "summary": "Германы гол урсгалын намууд мужийн сонгуульд хэт барууны үзэлтэй \"Германы төлөөх хувилбар\" (AfD) намыг засгийн эрхэд гаргахгүйн тулд нэгдсэн нэр дэвшигчийг дэмжлээ. Эдгээр намууд хэт барууны хүчнийг засгийн эрхээс хол байлгах улс төрийн \"галт хана\" хэмээх зарчмыг удаан хугацаанд баримталж ирсэн юм.",
+  "category": "Улс төр",
+  "created": "2026-12-08T02:18:48.393423+00:00"
+ },
+ {
   "id": "1b044905b0b1",
   "source_id": "aljazeera",
   "source_name": "Al Jazeera",
