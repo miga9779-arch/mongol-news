@@ -1,5 +1,53 @@
 [
  {
+  "id": "ef63b480f546",
+  "source_id": "france24",
+  "source_name": "France 24",
+  "link": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+  "orig_title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+  "published": "2026-12-08T03:12:40+00:00",
+  "title": "Зеленский АНУ-ыг Орост шахалт үзүүлэхийг уриалав",
+  "summary": "Украины Ерөнхийлөгч Владимир Зеленский даваа гарагт АНУ-ыг дайныг зогсоохын тулд Москвад шахалт үзүүлэхийг уриаллаа. Энэ үеэр АНУ-ын Ерөнхийлөгч Дональд Трамп Киевт олгох тусламжийг танана гэж сүрдүүлжээ. Ирэх долоо хоногт болох G20-ийн дээд хэмжээний уулзалтад оролцохоос хасагдсан Зеленский Европын дэмжлэгийг эрэлхийлж байна. АНУ, Оросын харилцаа дулаарч байгаа нь хэлэлцээнд Украиныг гадуурхахад хүргэж болзошгүй гэсэн болгоомжлол байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-08T03:30:45.049951+00:00"
+ },
+ {
+  "id": "211a2d8f1d03",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+  "orig_title": "India’s Modi mocked over staged ‘act of devotion’",
+  "published": "2026-12-08T02:51:36+00:00",
+  "title": "Энэтхэгийн Ерөнхий сайд Модигийн сүмд зочилсон нь цахим орчинд шоолуулав",
+  "summary": "Энэтхэгийн Ерөнхий сайд Нарендра Моди саяхан сүмд зочилсон нь цахим сүлжээнд хошигнол, шоглолын сэдэв болжээ. Хэрэглэгчид энэхүү айлчлалын үеэр зохион байгуулсан нарийн төвөгтэй камерын зохион байгуулалтыг онцлон, сүсэглэлийн үйлдлийг урьдчилан найруулсан мэт харагдуулсан гэж шоолж байна.",
+  "category": "Улс төр",
+  "created": "2026-12-08T03:30:50.472683+00:00"
+ },
+ {
+  "id": "49497c23bd71",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+  "orig_title": "Australian police arrest citizen accused of spying for China",
+  "published": "2026-12-08T02:29:42+00:00",
+  "title": "Австралийн цагдаа Хятадын төлөө тагнуул хийсэн хэргээр иргэнээ баривчлав",
+  "summary": "Австралийн цагдаа Хятадын төлөө тагнуул хийсэн гэх хардлагаар тус улсын иргэнийг баривчилжээ. Цагдаагийн мэдээлснээр Сидней хотын оршин суугч энэ эр Хонконгийн ардчиллыг дэмжигч идэвхтний талаарх мэдээллийг Хятадын төрийн аюулгүй байдлын байгууллагад зориулан цуглуулсан гэж үзэж байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-08T03:30:55.584296+00:00"
+ },
+ {
+  "id": "b48982d7db75",
+  "source_id": "aljazeera",
+  "source_name": "Al Jazeera",
+  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+  "orig_title": "Reports of up to 100 killed in southern Somalia",
+  "published": "2026-12-08T02:14:29+00:00",
+  "title": "Сомалийн өмнөд хэсэгт 100 хүртэл хүн амь үрэгдсэн гэх мэдээлэл гарчээ",
+  "summary": "Сомалийн баруун өмнөд хэсэгт төв засгийн газар болон албан тушаалаасаа огцруулагдсан мужийн удирдагчийн хооронд байлдаан ширүүсчээ. Мөргөлдөөний улмаас 100 хүртэлх хүн амь үрэгдсэн гэх мэдээлэл гарч байна.",
+  "category": "Дэлхий",
+  "created": "2026-12-08T03:30:59.546448+00:00"
+ },
+ {
   "id": "fa609b9d0e65",
   "source_id": "france24",
   "source_name": "France 24",
